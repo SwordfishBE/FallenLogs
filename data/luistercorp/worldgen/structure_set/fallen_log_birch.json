@@ -1,0 +1,18 @@
+{
+    "structures": [
+      {
+        "structure": "luistercorp:fallen_log_birch",
+        "weight": 1
+      }
+    ],
+    "placement": {
+      "type": "minecraft:random_spread",
+      "frequency_reduction_method": "default",
+      "spread_type": "triangular",
+      "salt": 37529846,
+      "frequency": 0.75,
+      "spacing": 17,
+      "separation": 12
+    }
+  }
+  

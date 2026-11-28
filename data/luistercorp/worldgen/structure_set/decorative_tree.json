@@ -1,0 +1,18 @@
+{
+    "structures": [
+      {
+        "structure": "luistercorp:decorative_tree",
+        "weight": 1
+      }
+    ],
+    "placement": {
+      "type": "minecraft:random_spread",
+      "frequency_reduction_method": "default",
+      "spread_type": "triangular",
+      "salt": 3510290,
+      "frequency": 0.59,
+      "spacing": 26,
+      "separation": 18
+    }
+  }
+  

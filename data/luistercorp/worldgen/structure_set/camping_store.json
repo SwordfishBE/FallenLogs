@@ -1,0 +1,21 @@
+{
+  "structures": [
+    {
+      "structure": "luistercorp:camping_store",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency_reduction_method": "default",
+    "spread_type": "triangular",
+    "salt": 189018,
+    "frequency": 0.37,
+    "spacing": 25,
+    "separation": 14,
+    "exclusion_zone": {
+      "chunk_count": 8,
+      "other_set": "luistercorp:fallen_log_oak"
+        }
+      }
+    }

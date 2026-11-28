@@ -1,0 +1,18 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        "minecraft:red_poplar_leaves",
+        "minecraft:yellow_poplar_leaves",
+        "minecraft:orange_poplar_leaves",
+        "minecraft:shelf_mushroom"
+      ]
+    },
+    {
+      "processor_type": "minecraft:gravity",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+      "offset": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_sapling",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.luistercorp.structure.decorative_tree.title",
+      "fallback": "Decorative and Wooded"
+    },
+    "description": {
+      "translate": "advancement.luistercorp.structure.decorative_tree.description",
+      "fallback": "Find a Decorative Tree"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "luistercorp:troncos/fallen_logs",
+  "criteria": {
+    "decorative_tree": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:decorative_tree"
+            }
+          }
+        }
+      }
+    }
+  }
+}

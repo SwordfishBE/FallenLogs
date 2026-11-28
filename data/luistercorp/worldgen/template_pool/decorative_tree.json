@@ -1,0 +1,24 @@
+{
+    "name": "luistercorp:decorative_tree",
+    "fallback": "minecraft:empty",
+    "elements": [
+      {
+        "weight": 1,
+        "element": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "location": "luistercorp:decorative_tree/decorative_tree_1",
+          "processors": "minecraft:empty"
+        }
+      },
+      {
+        "weight": 1,
+        "element": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "location": "luistercorp:decorative_tree/decorative_tree_2",
+          "processors": "minecraft:empty"
+        }
+      }
+    ]
+  }

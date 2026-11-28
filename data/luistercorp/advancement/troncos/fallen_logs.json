@@ -1,0 +1,246 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_axe",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.luistercorp.structures.fallen_logs.title",
+      "fallback": "The Phantom Lumberjack"
+    },
+    "description": {
+      "translate": "advancement.luistercorp.structures.fallen_logs.description",
+      "fallback": "Find all types of Fallen Logs"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "story/smelt_iron",
+  "criteria": {
+    "acacia": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_acacia"
+            }
+          }
+        }
+      }
+    },
+    "cerezo": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_cherry"
+            }
+          }
+        }
+      }
+    },
+    "jungla": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_jungle"
+            }
+          }
+        }
+      }
+    },
+    "megataiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_mega_spruce"
+            }
+          }
+        }
+      }
+    },
+    "roble_oscuro": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_dark_oak"
+            }
+          }
+        }
+      }
+    },
+    "roble_palido": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_pale_oak"
+            }
+          }
+        }
+      }
+    },
+    "azalea": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_azalea"
+            }
+          }
+        }
+      }
+    },
+    "manglar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_mangrove"
+            }
+          }
+        }
+      }
+    },
+    "pantano": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_swamp"
+            }
+          }
+        }
+      }
+    },
+    "abedul": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_birch"
+            }
+          }
+        }
+      }
+    },
+    "bosque": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_oak"
+            }
+          }
+        }
+      }
+    },
+    "taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_spruce"
+            }
+          }
+        }
+      }
+    },
+    "poplar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:fallen_log_poplar"
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "acacia"
+    ],
+    [
+      "cerezo"
+    ],
+    [
+      "jungla"
+    ],
+    [
+      "megataiga"
+    ],
+    [
+      "roble_oscuro"
+    ],
+    [
+      "roble_palido"
+    ],
+    [
+      "azalea"
+    ],
+    [
+      "manglar"
+    ],
+    [
+      "pantano"
+    ],
+    [
+      "abedul"
+    ],
+    [
+      "bosque"
+    ],
+    [
+      "taiga"
+    ],
+    [
+      "poplar"
+    ]
+  ]
+}

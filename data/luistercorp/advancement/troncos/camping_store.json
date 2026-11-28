@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.luistercorp.structure.camping_store.title",
+      "fallback": "Trip With Friends"
+    },
+    "description": {
+      "translate": "advancement.luistercorp.structure.camping_store.description",
+      "fallback": "Find a Camping Store"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "luistercorp:troncos/fallen_logs",
+  "criteria": {
+    "camping_store": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "luistercorp:camping_store"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "pack": {
+        "min_format": [128, 2],
+        "max_format": [128, 2],
+        "description": [
+        "",
+        {"text":"Add","color":"#66ff99"},
+        {"text":" new variety ","color":"#ffffcc"},
+        " ",
+        {"text":"Fallen Logs","color":"#99cc33"},
+      "\n",
+      { "text": "Luister Corp ©", "color": "#55FFFF" },
+      "             ",
+      { "text": "v6.24", "color": "dark_gray" }
+        ]
+    }
+}

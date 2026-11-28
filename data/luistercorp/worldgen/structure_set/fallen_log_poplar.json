@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "luistercorp:fallen_log_poplar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency_reduction_method": "default",
+    "spread_type": "triangular",
+    "salt": 37529847,
+    "frequency": 0.9,
+    "spacing": 17,
+    "separation": 12
+  }
+}
